@@ -1,0 +1,21 @@
+# Keil build outputs
+Objects/
+Listings/
+
+# Keil user-specific
+*.uvguix.*
+*.uvoptx
+
+# Debug config
+DebugConfig/
+
+# IDE temp files
+.codegraph/
+.reasonix/
+
+# Extracted temp
+tmp_extract2/
+
+# JLink / ST-Link logs
+JLinkLog.txt
+*.jlink
